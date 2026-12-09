@@ -4,7 +4,7 @@ const { getActiveAccountBan, getAccountBanMessage } = require('../account-ban');
 const cookieOptions = require('../auth-cookie-options');
 
 async function requireAuthenticatedUser(req, res, next) {
-    const token = req.cookies?.token;
+    const token = req.cookies?.token; 
     if (!token) {
         return res.status(401).json({ message: 'Please sign in to continue.' });
     }
